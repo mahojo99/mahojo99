@@ -1,36 +1,22 @@
-## Hi, I’m Magnus
-
-I’m a software developer in Norway. Here are two products I’ve built and launched.
+**Hi, I’m Magnus** · Software developer in Norway · [Contributions ↓](https://github.com/mahojo99#js-contribution-activity-description)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://siteobservatory.com/"><img src="assets/site-observatory.png" width="100%" alt="Site Observatory’s public demo workspace showing example websites and report status"></a>
-<br><br>
-<strong><a href="https://siteobservatory.com/">Site Observatory</a></strong><br>
-Helps agencies find what to fix on client websites and send reports under their own brand.
-<br><br>
-<a href="https://siteobservatory.com/first-look">Try it free ↗</a>
+<a href="https://siteobservatory.com/"><img src="assets/site-observatory.png" width="100%" alt="Site Observatory’s live website review workspace"></a><br>
+<strong><a href="https://siteobservatory.com/first-look">Site Observatory</a></strong><br>
+AI website reviews for agencies.
 </td>
 <td width="50%" valign="top">
-<a href="https://kveili.com/"><img src="assets/kveili.png" width="100%" alt="Kveili’s barcode scanner and yarn collection on iPhone"></a>
-<br><br>
-<strong><a href="https://kveili.com/">Kveili</a></strong><br>
-Scan yarn in a shop with your iPhone. See how much you own and if the dye lot matches.
-<br><br>
-<a href="https://apps.apple.com/app/id6840958447">App Store ↗</a>
+<a href="https://kveili.com/"><img src="assets/kveili.png" width="100%" alt="Kveili’s barcode scanner and yarn collection on iPhone"></a><br>
+<strong><a href="https://apps.apple.com/app/id6840958447">Kveili</a></strong><br>
+An iPhone app for knitters and crocheters.
 </td>
 </tr>
 </table>
 
-**Code** · [StatFind](https://github.com/mahojo99/statfind) compares keyword and semantic search for Norwegian statistics. [Live demo](https://statfind.vercel.app/) · [Results](https://github.com/mahojo99/statfind/blob/main/evaluation-report.md)
+### Research
 
-## Research & Publications
+**[TinyML for IoT intrusion detection](https://www.ntnu.no/ojs/index.php/nikt/article/view/6513)** · Co-author · NISK 2025 · **0.976 F1 with a 31 KB model**
 
-**[Lightweight Machine Learning Models for Intrusion Detection on IoT Devices](https://www.ntnu.no/ojs/index.php/nikt/article/view/6513)**  
-Co-author · Peer-reviewed paper · NISK 2025  
-Our 31 KB neural network achieved an F1 score of 0.976 on the ToN_IoT dataset.
-
-**[Visual Similarity Is Not Enough](https://hdl.handle.net/11250/5545173)**  
-Master’s thesis · 2026 · In collaboration with eSmart Systems  
-I combined a photo of an undamaged part with a short description of a defect to find inspection images showing that fault.
+**[Visual Similarity Is Not Enough](https://hdl.handle.net/11250/5545173)** · Industrial defect search · MSc thesis with eSmart Systems, 2026
