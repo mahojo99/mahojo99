@@ -10,7 +10,7 @@ I’m a software engineer in Norway. Here are two products I’ve built and laun
 <strong><a href="https://siteobservatory.com/">Site Observatory</a></strong><br>
 Helps agencies find what to fix on client websites and send reports under their own brand.
 <br><br>
-<a href="https://siteobservatory.com/first-look">Try a free first look ↗</a>
+<a href="https://siteobservatory.com/first-look">Try it free ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://kveili.com/"><img src="assets/kveili.png" width="100%" alt="Kveili’s barcode scanner and yarn collection on iPhone"></a>
