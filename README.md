@@ -1,6 +1,6 @@
 ## Hi, I’m Magnus
 
-I’m a software engineer in Norway. Here are two products I’ve built and launched.
+I’m a software developer in Norway. Here are two products I’ve built and launched.
 
 <table>
 <tr>
