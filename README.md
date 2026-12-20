@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://siteobservatory.com/"><img src="assets/site-observatory.png" width="100%" alt="Site Observatory’s live website review workspace"></a><br>
+<a href="https://siteobservatory.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-home-dark.png"><img src="assets/site-home-light.png" width="100%" alt="Site Observatory homepage — Know what to fix on every client website."></picture></a><br>
 <strong><a href="https://siteobservatory.com/first-look">Site Observatory</a></strong><br>
 AI website reviews for agencies.
 </td>
