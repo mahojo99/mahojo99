@@ -1,4 +1,4 @@
-**Hi, I’m Magnus** · Software developer in Norway · [Contributions ↓](https://github.com/mahojo99#js-contribution-activity-description)
+**Hi, I’m Magnus** · Software developer in Norway
 
 <table>
 <tr>
